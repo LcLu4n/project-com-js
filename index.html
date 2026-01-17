@@ -26,30 +26,30 @@
 
         <label>
             converter <b>de:</b>
-            <select>
-                <option>U$ Dólar Americano</option>
-                <option>€ Euro</option>
+            <select class="currency-select">
+                <option value="dolar">U$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
             </select>
         </label>
 
         <label>
             valor:
-            <input type="number" placeholder="10.000,00">
+            <input id="value-cash" type="number" placeholder="10.000,00">
         </label>
 
-        <button>Converter</button>
+        <button class="convert-button">Converter</button>
 
         <section>
             <div class="currency-box">
                 <img src="/assets/logo-beasil.webp" alt="moeda-brasil">
-                <p>Real</p>
-                <p>R$ 0,00</p>
+                <p class="currency">Real</p>
+                <p class="currency-convert-first">R$ 0,00</p>
             </div>
             <img id="arrow" src="/assets/R.png" alt="arrows-value">
             <div class="currency-box">
-                 <img src="/assets/USA-logo.webp" alt="moeda-americara">
-                <p>Dólar Americano</p>
-                <p>U$ 0,00</p>
+                 <img class="currency-img" src="/assets/USA-logo.webp" alt="moeda-americara">
+                <p class="currency" id="names-values">Dólar Americano</p>
+                <p class="currency-value">U$ 0,00</p>
             </div>
         </section>
     </main>
