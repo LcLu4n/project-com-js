@@ -9,8 +9,7 @@ function convertValues() {
 
     const dolarToday = 5.25;
     const euroToday = 6.20;
-
-    inputValue / dolarToday;
+    const yuanToday = 1.29;
 
     if (currencySelect.value == 'dolar') {
         valuetotal.innerHTML = new Intl.NumberFormat("en-US", {
@@ -25,6 +24,14 @@ function convertValues() {
             currency: "EUR"
         }).format(inputValue / euroToday);
     };
+
+     if (currencySelect.value == 'yuan') {
+        valuetotal.innerHTML = new Intl.NumberFormat("zh-CN", {
+            style: "currency",
+            currency: "CNY"
+        }).format(inputValue / yuanToday);
+    };
+
 
 
     realValue.innerHTML = new Intl.NumberFormat("pt-br", {
@@ -46,6 +53,11 @@ function changeCurrency() {
     if (currencySelect.value == 'euro') {
         currencyNames.innerHTML = 'Euro';
         currencyImg.src = '/assets/euro-logo.png';
+    }
+
+    if (currencySelect.value == 'yuan') {
+        currencyNames.innerHTML = 'Yuan';
+        currencyImg.src = '/assets/china.pgn.webp';
     }
 
     convertValues();
